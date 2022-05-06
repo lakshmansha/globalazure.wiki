@@ -4,6 +4,8 @@
 
 * Install VS Code
 
+* Install IIS Manager
+
 * Create Azure DevOps Account
 
 * Create the Project in Organization

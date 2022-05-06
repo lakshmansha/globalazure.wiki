@@ -17,3 +17,7 @@ Make sure the following prerequisites are satisfied in your computer before star
 Navigate to the clone folder(D:\Handson\globalazure)
 Run npm install
 Run npm start in the command prompt and you make sure you see the below screen by navigating to the URL http://localhost:4200/
+
+Push the Code to **Your Project** Created On Azure DevOps.
+
+**Next Step**: [Setup CI Pipeline](./CI-Pipeline)

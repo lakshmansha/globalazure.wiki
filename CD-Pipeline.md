@@ -1,6 +1,4 @@
-##  Deployment Pipelines<br>
-<br>
-
+##  Deployment Pipelines
 ### On-Premises
 
 * Download the Pipeline via [Pipeline](https://globalazurestrg.blob.core.windows.net/assets/cd-inpremises-pipeline.json) 

@@ -10,7 +10,11 @@
 
 ![Create Project](https://globalazurestrg.blob.core.windows.net/assets/Create_Project.png)
 
-* Create Deployment Pool under Organization Settings  in https://dev.azure.com/public-org/_settings/deploymentpools  
+* Create Deployment Pool under Organization Settings in 
+```
+https://dev.azure.com/<org-name>/_settings/deploymentpools
+  
+```
 
 ![Deployment Pool Setup](https://globalazurestrg.blob.core.windows.net/assets/deployment_pools.png)
 

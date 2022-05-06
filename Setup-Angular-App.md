@@ -1,6 +1,6 @@
 This hands-on we will be using the angular app sample code that is available in GitHub.
 
-[https://public-org@dev.azure.com/public-org/GlobalAzure/_git/GlobalAzureApp](https://public-org@dev.azure.com/public-org/GlobalAzure/_git/GlobalAzureApp)
+<a href="https://dev.azure.com/public-org/GlobalAzure/_git/GlobalAzureApp" target="_blank">https://dev.azure.com/public-org/GlobalAzure/_git/GlobalAzureApp</a>
 
 Make sure the following prerequisites are satisfied in your computer before starting this exercise.
 

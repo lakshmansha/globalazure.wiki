@@ -1,7 +1,7 @@
 ## Build Pipeline
 
 
-* Download the Pipeline via <a href="https://globalazurestrg.blob.core.windows.net/assets/ci-pipeline.json" target="_blank">Pipeline</a>
+* Download the Pipeline via <a href="https://1drv.ms/u/s!AnfgEBVowf9BjUIAulkLoQMj7fo4?e=OiCtX4" target="_blank">Pipeline</a>
 
 * Follow the Steps in the Video <br>
 <br>
